@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Shadil &amp; Huzaifiya — Reception Invitation</title>
+<meta name="claude:search" content="A digital wedding reception invitation in cream, gold and sage green. Sections for the story, invitation, the day with a map button, a live countdown, RSVP and a wish form, with a Bismillah opening. Looks like an online wedding card or e-invite.">
+<meta name="theme-color" content="#F4F4EF">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Great+Vibes&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light;
+--bg:#F4F4EF;--card:#FBFBF8;--ink:#5F6E63;--muted:#8B988E;--gold:#7F9482;--gold2:#A9BBAB;--line:#DDE3D9;--green:#6E866F;--sage:#E4EAE0}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:'Cormorant Garamond',Georgia,serif;text-align:center;line-height:1.6}
+nav{position:sticky;top:0;z-index:20;background:rgba(244,244,239,.92);backdrop-filter:blur(8px);padding-top:env(safe-area-inset-top,0px)}
+.bar{max-width:1000px;margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:12px;padding:14px 20px}
+.logo{font:400 1.6rem 'Great Vibes',cursive;color:var(--gold)}
+.links{display:flex;gap:22px;font:400 .68rem 'Jost',sans-serif;letter-spacing:.18em;text-transform:uppercase}
+.links a{color:var(--ink);text-decoration:none}
+.pill,.btn{display:inline-block;border:0;cursor:pointer;text-decoration:none;color:#fff;background:linear-gradient(180deg,var(--gold2),var(--gold));border-radius:999px;padding:12px 26px;font:500 .7rem 'Jost',sans-serif;letter-spacing:.18em;text-transform:uppercase;box-shadow:0 6px 14px rgba(110,134,111,.3)}
+.pill{padding:9px 18px}
+.btn.ghost{background:var(--card);color:var(--ink);border:1px solid var(--line);box-shadow:none}
+#progress{height:2px;width:0;background:var(--gold2)}
+main{max-width:1000px;margin:0 auto;padding:28px 18px 40px}
+.card{position:relative;background:#FBFBF8;border:1px solid var(--line);border-radius:28px;box-shadow:0 18px 40px rgba(80,100,85,.08);padding:46px 24px;overflow:hidden}
+.card+.card,.grid,.card+.grid,.grid+.grid{margin-top:26px}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:26px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}.links{display:none}}
+.flower{position:absolute;width:118px;height:118px;opacity:.95;pointer-events:none}
+.tl{top:-6px;right:-6px}.bl{bottom:-6px;left:-6px;transform:scale(-1)}.br{bottom:-6px;right:-6px;transform:scaleY(-1)}
+.eyebrow{font:400 .72rem 'Jost',sans-serif;letter-spacing:.35em;text-transform:uppercase;color:var(--muted)}
+h1,h2{font-weight:500;letter-spacing:.2em;text-transform:uppercase;margin:0}
+.invited{font-size:clamp(2.4rem,9vw,3.6rem);margin:8px 0 6px}
+.sub{font-style:italic;color:var(--muted);font-size:1.15rem}
+h1.script{font:400 clamp(1.7rem,6.5vw,2.3rem)/1.2 'Great Vibes',cursive;letter-spacing:0;text-transform:none;color:var(--gold);margin:16px 0 8px}
+.orn{display:flex;align-items:center;justify-content:center;gap:10px;margin:22px auto;color:var(--gold)}
+.orn::before,.orn::after{content:"";width:46px;height:1px;background:var(--gold2)}
+.orn i{width:6px;height:6px;background:var(--gold);transform:rotate(45deg)}
+.name{font:400 clamp(3.4rem,16vw,5.6rem)/1.15 'Great Vibes',cursive;color:var(--gold);letter-spacing:0}
+.amp{display:block;font-style:italic;color:var(--gold);margin:4px 0;font-size:1.4rem}
+.date{letter-spacing:.3em;font-size:.95rem;margin-top:8px}
+.small{font:300 .75rem 'Jost',sans-serif;letter-spacing:.16em;color:var(--muted)}
+h2{font-size:clamp(1.5rem,5vw,2rem)}
+.slides{min-height:230px;display:flex;align-items:center;justify-content:center;gap:12px}
+.arrow{width:38px;height:38px;border-radius:50%;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer;font-size:1rem}
+.slide{flex:1;max-width:420px}
+.slide p{font-size:1.15rem;margin:18px 0 0;color:var(--muted)}
+.dots{display:flex;justify-content:center;gap:8px;margin-top:14px}
+.dots span{width:8px;height:8px;border-radius:50%;background:var(--line)}
+.dots .on{background:var(--gold)}
+.msg{font-size:1.3rem;max-width:440px;margin:0 auto}
+.who{font:400 clamp(2.6rem,11vw,3.8rem)/1.2 'Great Vibes',cursive;color:var(--gold);margin:8px 0}
+.dayline{font-size:1.3rem;letter-spacing:.2em;text-transform:uppercase;margin:14px 0 2px}
+.venue{font-weight:600;letter-spacing:.18em;text-transform:uppercase;font-size:1.15rem;margin:8px 0}
+.count{display:grid;grid-template-columns:repeat(4,1fr);margin:24px 0 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.count div{padding:16px 4px;border-left:1px solid var(--line)}.count div:first-child{border:0}
+.count b{display:block;font-size:2.1rem;font-weight:500;line-height:1}
+.count span{font:400 .6rem 'Jost',sans-serif;letter-spacing:.25em;color:var(--muted)}
+.leaf{height:170px;margin-top:24px;border-radius:18px;background:radial-gradient(circle at 50% 120%,var(--sage),transparent 70%),radial-gradient(circle at 70% 30%,#E9EEE5,transparent 55%)}
+.stack{display:grid;gap:12px;max-width:300px;margin:20px auto 0}
+.field{width:100%;border:1px solid var(--line);background:var(--card);border-radius:10px;padding:13px 14px;font:300 .9rem 'Jost',sans-serif;color:var(--ink);margin-top:12px}
+textarea.field{min-height:90px;resize:vertical}
+.thanks{margin-top:14px;color:var(--green);font-size:1.1rem;min-height:1.6em}
+footer{padding:20px 20px calc(48px + env(safe-area-inset-bottom,0px))}
+.mono{font-size:2rem;letter-spacing:.1em;color:var(--ink)}
+.replay{background:none;border:0;color:var(--gold);font:400 .65rem 'Jost',sans-serif;letter-spacing:.25em;text-decoration:underline;cursor:pointer;margin-top:14px;text-transform:uppercase}
+#intro{position:fixed;inset:0;z-index:50;background:var(--bg);display:flex;flex-direction:column;align-items:center;justify-content:center;gap:14px;transition:opacity 1s,visibility 1s}
+#intro.gone{opacity:0;visibility:hidden}
+#intro .bis{font-size:3.4rem;color:var(--gold);animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{opacity:.55}}
+.fade{opacity:0;transform:translateY(16px);transition:opacity .8s,transform .8s}.fade.in{opacity:1;transform:none}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{animation:none!important;transition-duration:.01ms!important}}
+</style>
+</head>
+<body>
+<svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
+<symbol id="fl" viewBox="0 0 80 80">
+<g fill="none" stroke="#8DA08F" stroke-width="1.1" stroke-linecap="round"><path d="M79 1C62 12 46 28 32 54"/><path d="M79 1C70 20 63 38 57 64"/><path d="M79 1C66 8 52 12 40 14"/></g>
+<g fill="#A9BDAA" opacity=".9"><ellipse cx="68" cy="12" rx="7" ry="3.6" transform="rotate(35 68 12)"/><ellipse cx="58" cy="22" rx="7" ry="3.6" transform="rotate(50 58 22)"/><ellipse cx="48" cy="34" rx="7" ry="3.6" transform="rotate(60 48 34)"/><ellipse cx="70" cy="30" rx="7" ry="3.4" transform="rotate(-10 70 30)"/><ellipse cx="66" cy="46" rx="7" ry="3.4" transform="rotate(-5 66 46)"/></g>
+<g fill="#C6D4C3" opacity=".95"><ellipse cx="54" cy="12" rx="6.5" ry="3.2" transform="rotate(15 54 12)"/><ellipse cx="42" cy="20" rx="6.5" ry="3.2" transform="rotate(40 42 20)"/><ellipse cx="62" cy="36" rx="6" ry="3" transform="rotate(20 62 36)"/><ellipse cx="38" cy="44" rx="6" ry="3" transform="rotate(75 38 44)"/></g>
+<g fill="#B6C6D0" opacity=".9"><circle cx="48" cy="46" r="2.6"/><circle cx="53" cy="42" r="2.4"/><circle cx="52" cy="50" r="2.4"/><circle cx="46" cy="52" r="2.2"/><circle cx="57" cy="47" r="2.2"/></g>
+<g><circle cx="28" cy="58" r="14" fill="#F1E9E0" stroke="#E2D6C8" stroke-width=".7"/><circle cx="28" cy="58" r="10" fill="#F7F1EA" stroke="#E2D6C8" stroke-width=".6"/><circle cx="28" cy="58" r="6" fill="#EFE4D8" stroke="#DCCDBD" stroke-width=".5"/><path d="M28 58c0-2.5 3.5-2.5 3.5 0s-4.5 4.5-7 1" fill="none" stroke="#D5C4B2" stroke-width=".8"/></g>
+<g><circle cx="58" cy="66" r="7" fill="#F4EEE6" stroke="#E2D6C8" stroke-width=".6"/><circle cx="58" cy="66" r="3.6" fill="#EADFD2"/></g>
+</symbol></defs></svg>
+
+<div id="intro" role="dialog" aria-label="Opening"><div class="bis" aria-label="Bismillah">﷽</div><div class="eyebrow">Opening invitation</div></div>
+
+<nav><div class="bar"><div class="logo">Shadil &amp; Huzaifiya</div>
+<div class="links"><a href="#story">Story</a><a href="#invitation">Invitation</a><a href="#day">The Day</a><a href="#wishes">Wishes</a></div>
+<a class="pill" href="#rsvp">RSVP</a></div><div id="progress"></div></nav>
+
+<main>
+<section class="card" id="home">
+<svg class="flower tl" viewBox="0 0 80 80"><use href="#fl"/></svg><svg class="flower bl" viewBox="0 0 80 80"><use href="#fl"/></svg><svg class="flower br" viewBox="0 0 80 80"><use href="#fl"/></svg>
+<div style="font-size:1.8rem;color:var(--gold)" aria-label="Bismillah">﷽</div>
+<div class="eyebrow" style="margin-top:12px">Please join us</div>
+<div class="sub" style="font-size:1rem">for</div>
+<h1 class="script">the Reception of</h1>
+<div class="name">Shadil</div><span class="amp">&amp;</span><div class="name">Huzaifiya</div>
+<div class="date" style="margin-top:22px">27 . 03 . 2027</div>
+<div class="small" style="margin-top:8px">SATURDAY</div>
+<div class="small" style="margin-top:14px">COSMOPOLITAN CONVENTION CENTER</div>
+</section>
+
+<section class="card fade" id="story">
+<svg class="flower tl" viewBox="0 0 80 80"><use href="#fl"/></svg>
+<div class="slides"><button class="arrow" id="prev" aria-label="Previous">‹</button>
+<div class="slide"><h2 id="sTitle"></h2><p id="sText"></p></div>
+<button class="arrow" id="next" aria-label="Next">›</button></div>
+<div class="dots" id="dots"></div>
+</section>
+
+<section class="card fade" id="invitation">
+<svg class="flower bl" viewBox="0 0 80 80"><use href="#fl"/></svg><svg class="flower br" viewBox="0 0 80 80"><use href="#fl"/></svg>
+<div class="orn"><i></i></div>
+<p class="msg">With immense joy,<br>we are delighted to invite you and your family to the Reception of</p>
+<div class="who">Shadil Naushad</div><div class="sub">and</div><div class="who">Huzaifiya</div>
+<div class="orn"><i></i></div>
+</section>
+
+<div class="grid fade" id="day">
+<section class="card"><h2>The Day</h2><div class="orn"><i></i></div>
+<div class="small">RECEPTION</div>
+<div class="dayline">27 March 2027</div><div class="small">SATURDAY</div>
+<div class="orn"><i></i></div>
+<div class="venue">Cosmopolitan Convention Center</div>
+<a class="btn" style="margin-top:20px" href="https://www.google.com/maps/search/?api=1&query=Cosmopolitan%20Convention%20Center" target="_blank" rel="noopener">Get Directions →</a>
+</section>
+<section class="card"><svg class="flower tl" viewBox="0 0 80 80"><use href="#fl"/></svg><h2>The Countdown<br>Begins</h2>
+<div class="count" id="count"></div><p class="sub" id="cmsg"></p><div class="leaf"></div></section>
+</div>
+
+<div class="grid fade" id="wishes">
+<section class="card" id="rsvp"><svg class="flower tl" viewBox="0 0 80 80"><use href="#fl"/></svg><h2>Will You Be<br>Joining Us?</h2>
+<p class="sub">It would mean a lot to have you with us on our special day.</p>
+<div class="stack"><input class="field" id="rn" placeholder="Your Name" aria-label="Your name" style="margin-top:0"><button class="btn" data-a="yes" data-r="We can’t wait to celebrate with you. Jazakallah khair!">✓ Yes, I’ll be there</button>
+<button class="btn ghost" data-a="no" data-r="You will be missed. Your duas are in our hearts.">✕ Sorry, can’t make it</button></div>
+<div class="thanks" id="rthanks" aria-live="polite"></div></section>
+<section class="card"><h2>Leave a Wish</h2><div class="orn"><i></i></div>
+<p class="sub">Share your blessings and best wishes for Shadil &amp; Huzaifiya.</p>
+<div style="max-width:320px;margin:0 auto"><input class="field" id="wn" placeholder="Your Name" aria-label="Your name"><textarea class="field" id="wm" placeholder="Your Message" aria-label="Your message"></textarea>
+<button class="btn" id="send" style="margin-top:14px;width:100%">Send Wish →</button></div>
+<div class="thanks" id="wthanks" aria-live="polite"></div></section>
+</div>
+</main>
+
+<footer><div class="orn"><i></i></div><svg role="img" aria-label="S and H monogram" viewBox="0 0 160 160" width="150" height="150" style="display:block;margin:6px auto 0"><path d="M39 119A58 58 0 1 1 70 135" fill="none" stroke="#A9782A" stroke-width="1"/><g fill="none" stroke="#A9782A" stroke-width="1.1" stroke-linecap="round"><path d="M22 132C26 118 31 106 41 94"/></g><g fill="#A9782A"><ellipse cx="29" cy="112" rx="6" ry="2.6" transform="rotate(-50 29 112)"/><ellipse cx="38" cy="104" rx="6" ry="2.6" transform="rotate(-20 38 104)"/><ellipse cx="25" cy="123" rx="5.5" ry="2.4" transform="rotate(-80 25 123)"/><ellipse cx="42" cy="95" rx="5.5" ry="2.4" transform="rotate(-60 42 95)"/><ellipse cx="33" cy="108" rx="5" ry="2.2" transform="rotate(30 33 108)"/></g><g fill="#A9782A" text-anchor="middle" font-family="'Cormorant Garamond',Georgia,serif"><text x="52" y="74" font-size="58" font-weight="600">S</text><text x="82" y="94" font-size="42" font-style="italic" font-weight="500">&amp;</text><text x="108" y="132" font-size="58" font-weight="600">H</text></g></svg>
+<div class="logo" style="margin-top:8px">Shadil &amp; Huzaifiya</div>
+<div class="small" style="margin-top:6px">27 March 2027 · Cosmopolitan Convention Center</div>
+<button class="replay" id="replay">Replay Bismillah opening</button></footer>
+
+<script>
+var $=function(i){return document.getElementById(i)};
+// intro
+var intro=$("intro");function hideIntro(){intro.classList.add("gone")}
+setTimeout(hideIntro,2200);intro.addEventListener("click",hideIntro);
+$("replay").onclick=function(){window.scrollTo(0,0);intro.classList.remove("gone");setTimeout(hideIntro,2200)};
+// carousel
+var S=[["A Beautiful Beginning","Two hearts. One journey. A lifetime ahead."],["Written in Duas","Two families, one prayer: may Allah bless this union."],["Bound by Love","With every blessing, a new chapter begins."]],si=0,dots=$("dots");
+S.forEach(function(){dots.appendChild(document.createElement("span"))});
+function show(n){si=(n+S.length)%S.length;$("sTitle").textContent=S[si][0];$("sText").textContent=S[si][1];[].forEach.call(dots.children,function(d,i){d.className=i===si?"on":""})}
+$("prev").onclick=function(){show(si-1)};$("next").onclick=function(){show(si+1)};show(0);setInterval(function(){show(si+1)},6000);
+// countdown
+var target=new Date("2027-03-27T00:00:00");
+function tick(){var ms=target-new Date(),b=$("count");
+ if(ms<=0){b.innerHTML="";$("cmsg").textContent="Today is our special day. Alhamdulillah!";return}
+ var s=Math.floor(ms/1000),p=function(n){return String(n).padStart(2,"0")};
+ var a=[[Math.floor(s/86400),"DAYS"],[p(Math.floor(s%86400/3600)),"HOURS"],[p(Math.floor(s%3600/60)),"MIN"],[p(s%60),"SEC"]];
+ b.innerHTML=a.map(function(x){return"<div><b>"+x[0]+"</b><span>"+x[1]+"</span></div>"}).join("");
+ $("cmsg").textContent="Until the reception"}
+tick();setInterval(tick,1000);
+// rsvp + wish (opens WhatsApp with a ready message)
+var WA="917559982262";
+function wa(t){var u="https://wa.me/"+WA+"?text="+encodeURIComponent(t);var w=window.open(u,"_blank","noopener");if(!w)location.href=u}
+[].forEach.call(document.querySelectorAll("[data-r]"),function(b){b.onclick=function(){
+ var n=$("rn").value.trim(),who=n?n+" here. ":"";
+ var t=b.getAttribute("data-a")==="yes"?"Assalamu alaikum! "+who+"Yes, I will be there for Shadil & Huzaifiya's reception on 27 March 2027.":"Assalamu alaikum! "+who+"Sorry, I can't make it to Shadil & Huzaifiya's reception, but my duas are with you.";
+ $("rthanks").textContent=b.getAttribute("data-r")+" (WhatsApp will open. Press send to confirm.)";wa(t)}});
+$("send").onclick=function(){var n=$("wn").value.trim(),m=$("wm").value.trim();
+ if(!n||!m){$("wthanks").textContent="Please add your name and a message.";return}
+ $("wthanks").textContent="Thank you, "+n+". WhatsApp will open. Press send to share your wish.";
+ wa("Wishes for Shadil & Huzaifiya from "+n+": "+m);$("wn").value="";$("wm").value=""};
+// reveal + progress
+var io="IntersectionObserver"in window?new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add("in");io.unobserve(e.target)}})},{threshold:.1}):null;
+[].forEach.call(document.querySelectorAll(".fade"),function(el){io?io.observe(el):el.classList.add("in")});
+addEventListener("scroll",function(){var h=document.documentElement;$("progress").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%"},{passive:true});
+</script>
+</body>
+</html>
