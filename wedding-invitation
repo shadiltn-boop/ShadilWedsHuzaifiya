@@ -1,0 +1,299 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shadil & Huzaifiya | Wedding Invitation</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Great+Vibes&family=Montserrat:wght@300;400;500&display=swap" rel="stylesheet">
+
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+  background: #f8f5ef;
+  color: #514536;
+  font-family: 'Montserrat', sans-serif;
+  text-align: center;
+}
+
+.hero {
+  min-height: 100vh;
+  padding: 55px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background:
+    linear-gradient(rgba(248,245,239,.78),rgba(248,245,239,.88)),
+    url('https://images.unsplash.com/photo-1519741497674-611481863552?w=1600');
+  background-size: cover;
+  background-position: center;
+}
+
+.small {
+  letter-spacing: 5px;
+  font-size: 11px;
+  color: #a68a55;
+  text-transform: uppercase;
+}
+
+.bismillah {
+  font-size: 27px;
+  color: #a68a55;
+  margin-bottom: 35px;
+}
+
+.hero h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(55px, 12vw, 95px);
+  font-weight: 400;
+  color: #a4864d;
+  margin: 20px 0;
+}
+
+.ampersand {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 35px;
+  color: #b99b64;
+}
+
+.hero p { line-height: 2; }
+
+.gold-line {
+  width: 90px;
+  height: 1px;
+  background: #b99b64;
+  margin: 25px auto;
+}
+
+section {
+  padding: 85px 20px;
+}
+
+h2 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 42px;
+  font-weight: 500;
+  color: #9d804c;
+  margin-bottom: 25px;
+}
+
+.message {
+  max-width: 650px;
+  margin: auto;
+  line-height: 2.1;
+  font-size: 14px;
+}
+
+.details {
+  background: #eee7da;
+}
+
+.detail-card {
+  max-width: 500px;
+  margin: 15px auto;
+  padding: 30px;
+  border: 1px solid #c6ad7c;
+  background: rgba(255,255,255,.35);
+}
+
+.detail-card h3 {
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 27px;
+  color: #96794a;
+  margin-bottom: 12px;
+}
+
+.countdown {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  margin-top: 30px;
+}
+
+.time {
+  min-width: 70px;
+  padding: 15px 10px;
+  border: 1px solid #c6ad7c;
+}
+
+.time strong {
+  display: block;
+  font-family: 'Cormorant Garamond', serif;
+  font-size: 30px;
+  color: #987b4a;
+}
+
+.time span {
+  font-size: 9px;
+  letter-spacing: 2px;
+}
+
+.button {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 14px 30px;
+  color: white;
+  background: #a88b58;
+  text-decoration: none;
+  letter-spacing: 2px;
+  font-size: 11px;
+  border: none;
+  cursor: pointer;
+}
+
+.button:hover { background: #80663e; }
+
+footer {
+  padding: 45px 20px;
+  background: #eae2d4;
+}
+
+footer h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 48px;
+  margin: 15px 0;
+}
+
+.music-button {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  border: 1px solid #b99b64;
+  background: #f8f5ef;
+  color: #96794a;
+  border-radius: 50%;
+  width: 48px;
+  height: 48px;
+  cursor: pointer;
+}
+
+@media(max-width:480px) {
+  section { padding: 65px 18px; }
+  h2 { font-size: 35px; }
+}
+</style>
+</head>
+
+<body>
+
+<header class="hero">
+  <div class="bismillah">﷽</div>
+  <div class="small">Together with our families</div>
+
+  <p style="margin-top:25px;letter-spacing:3px">
+    REQUEST THE HONOUR OF YOUR PRESENCE
+  </p>
+
+  <h1>Shadil</h1>
+  <div class="ampersand">&</div>
+  <h1>Huzaifiya</h1>
+
+  <div class="gold-line"></div>
+
+  <p class="small">ARE GETTING MARRIED</p>
+  <p style="margin-top:20px">A beautiful beginning to forever</p>
+  <p style="margin-top:35px;color:#a4864d">SCROLL TO EXPLORE ↓</p>
+</header>
+
+<section>
+  <div class="small">A celebration of love</div>
+  <div class="gold-line"></div>
+  <h2>Our Wedding Invitation</h2>
+
+  <p class="message">
+    With the blessings of Allah and our beloved families,
+    we joyfully invite you to celebrate the beginning of
+    our new journey together.
+
+    Your presence and duas will make our special day
+    even more meaningful.
+  </p>
+</section>
+
+<section class="details">
+  <div class="small">Save the date</div>
+  <div class="gold-line"></div>
+  <h2>The Wedding Day</h2>
+
+  <div class="detail-card">
+    <h3>Wedding Ceremony</h3>
+    <p>Date: To be announced</p>
+    <p>Time: To be announced</p>
+    <p>Venue: To be announced</p>
+  </div>
+
+  <h2 style="margin-top:55px">Countdown to Forever</h2>
+  <p id="countdownMessage">Our special day is approaching...</p>
+
+  <div class="countdown" id="countdown">
+    <div class="time"><strong id="days">--</strong><span>DAYS</span></div>
+    <div class="time"><strong id="hours">--</strong><span>HOURS</span></div>
+    <div class="time"><strong id="minutes">--</strong><span>MINUTES</span></div>
+    <div class="time"><strong id="seconds">--</strong><span>SECONDS</span></div>
+  </div>
+</section>
+
+<section>
+  <div class="small">We would love to see you</div>
+  <div class="gold-line"></div>
+  <h2>Join Our Celebration</h2>
+
+  <p class="message">
+    Your presence is the most precious gift.
+    Please join us and bless our new beginning
+    with your prayers.
+  </p>
+
+  <a class="button" href="#" onclick="alert('Please update the wedding RSVP details first.');return false;">
+    RSVP
+  </a>
+</section>
+
+<footer>
+  <div class="small">With love and duas</div>
+  <h2>Shadil & Huzaifiya</h2>
+  <p>May Allah bless our journey together.</p>
+  <div class="gold-line"></div>
+  <p class="small">MADE WITH LOVE</p>
+</footer>
+
+<script>
+// Add the confirmed wedding date here.
+// Format: YYYY-MM-DDTHH:MM:SS
+const weddingDate = "";
+
+function updateCountdown() {
+  if (!weddingDate) {
+    document.getElementById("countdownMessage").textContent =
+      "Wedding date will be announced soon.";
+    return;
+  }
+
+  const distance = new Date(weddingDate).getTime() - Date.now();
+
+  if (distance <= 0) {
+    document.getElementById("countdownMessage").textContent =
+      "Today is our special day!";
+    return;
+  }
+
+  document.getElementById("days").textContent =
+    Math.floor(distance / 86400000);
+  document.getElementById("hours").textContent =
+    Math.floor((distance % 86400000) / 3600000);
+  document.getElementById("minutes").textContent =
+    Math.floor((distance % 3600000) / 60000);
+  document.getElementById("seconds").textContent =
+    Math.floor((distance % 60000) / 1000);
+}
+
+updateCountdown();
+setInterval(updateCountdown, 1000);
+</script>
+
+</body>
+</html>
